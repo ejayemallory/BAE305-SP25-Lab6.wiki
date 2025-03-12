@@ -19,12 +19,17 @@ By the end of this lab, we will write a program that enables the robot to move w
 - Motor Driver
 
 
+![image](https://github.com/user-attachments/assets/312c3fe0-8d45-48af-a356-f7febf87c822)
 
 > Figure 1; Computer Running Arduino
 
+![image](https://github.com/user-attachments/assets/dbe200ee-5048-4493-915a-0dc5402b85dc)
 
 > Figure 2; Materials from SparkFun Inventor's Kit
 
+![image](https://github.com/user-attachments/assets/44f95f66-5d55-49ae-b7e2-0ccc3c07d5ae)
+
+![image](https://github.com/user-attachments/assets/278bfdc1-b4e3-45d4-a150-a13a23cc10c9)
 
 
 # Test Procedures
@@ -36,6 +41,7 @@ This section deals with the method for obtaining your results. Make sure to be c
 ### Step 1
 Connect the ultrasonic sensor HC-SR04 as shown in Figure ___.
 
+![image](https://github.com/user-attachments/assets/598023bf-cf16-4a5d-a28c-b76149d73f8e)
 
 > Figure __; 
  
@@ -48,12 +54,15 @@ Connect the RedBoard to the computer and start the Arduino IDE on the computer.
 ### Step 3
 Program an algorithm to read the distance from the sensor and send the value over serial communications.
 
+![image](https://github.com/user-attachments/assets/50440eb3-75db-4950-8338-915a9093aa02)
+
 
 > Figure 7; Schematic for Step 3
 
 ### Step 4
 Use the ruler provided to test your algorithm.
 
+![image](https://github.com/user-attachments/assets/153b1478-db74-4483-85d0-a36fb98bb190)
 
 > Figure 8; Schematic for Step 4
 
@@ -61,9 +70,13 @@ Use the ruler provided to test your algorithm.
 
 ### Step 1
 Move the ultrasonic sensor connections on the RedBoard to pins 7 and 6. Connect the RedBoard, the Motor Driver, and the Motors as shown in Figure ___ .
+![image](https://github.com/user-attachments/assets/138010e0-5664-46e8-8680-f570eebd5641)
 
 
 > Figure __; Two Motor Connection
+
+![image](https://github.com/user-attachments/assets/265c5df7-62cd-4d3e-948f-99ad18fc5121)
+
 
 ### Step 2
 Write a program to control the movement of both motors. 
@@ -71,7 +84,6 @@ Write a program to control the movement of both motors.
 
 ### Step 3
 Insert commands via serial port to move both motors at 3 different speeds (slow, medium, fast). Test the program by making the motors move as if the robot were turning right, turning left, and going backward at any speed.
-
 
 ### Step 4
 Include the code from the distance sensor to make the motors stop when the distance measured is less than 10cm. 
