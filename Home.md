@@ -25,12 +25,15 @@ By the end of this lab, we will write a program that enables the robot to move w
 
 ![image](https://github.com/user-attachments/assets/dbe200ee-5048-4493-915a-0dc5402b85dc)
 
-> Figure 2; Materials from SparkFun Inventor's Kit
+> Figure 2; Materials from RedBoard and Ultrasonic Sensor from SparkFun Inventor's Kit
 
 ![image](https://github.com/user-attachments/assets/44f95f66-5d55-49ae-b7e2-0ccc3c07d5ae)
 
+> Figure 3: Motor Driver from SparkFun Inventor's kit.
+
 ![image](https://github.com/user-attachments/assets/278bfdc1-b4e3-45d4-a150-a13a23cc10c9)
 
+> Figure 4: Two Motors from SparkFun Inventor's Kit.
 
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
@@ -39,13 +42,14 @@ This section deals with the method for obtaining your results. Make sure to be c
 ### Part 1:
 
 ### Step 1
-Connect the ultrasonic sensor HC-SR04 as shown in Figure ___.
+Connect the ultrasonic sensor HC-SR04 as shown in Figure 3.
 
 ![image](https://github.com/user-attachments/assets/598023bf-cf16-4a5d-a28c-b76149d73f8e)
 
-> Figure __; 
+> Figure 5; Ultrasonic Sensor Connection
  
-> Figure __; Schematic for Step 1
+
+> Figure 6; Schematic for Step 1
 
 ### Step 2
 Connect the RedBoard to the computer and start the Arduino IDE on the computer.
@@ -56,15 +60,12 @@ Program an algorithm to read the distance from the sensor and send the value ove
 
 ![image](https://github.com/user-attachments/assets/50440eb3-75db-4950-8338-915a9093aa02)
 
+> Figure 7; 
 
-> Figure 7; Schematic for Step 3
 
 ### Step 4
 Use the ruler provided to test your algorithm.
 
-![image](https://github.com/user-attachments/assets/153b1478-db74-4483-85d0-a36fb98bb190)
-
-> Figure 8; Schematic for Step 4
 
 ### Part 2:
 
@@ -105,17 +106,18 @@ Include the code from the distance sensor to make the motors stop when the dista
 ### 3. The results obtained for step 3 of this lab are shown in the table below.
 
 
-> Figure 11;
+![image](https://github.com/user-attachments/assets/50440eb3-75db-4950-8338-915a9093aa02)
 
+> Figure 7; 
 
-> Figure 12; 
 
 
 
 ### 4. The results obtained for step 4 of this lab are shown below.
 
+![image](https://github.com/user-attachments/assets/153b1478-db74-4483-85d0-a36fb98bb190)
 
->Figure 13; 
+> Figure 8; Ruler Test to check accuracy of Ultrasonic Sensor. 
 
 
 > Figure 14; 
