@@ -70,11 +70,12 @@ Use the ruler provided to test your algorithm.
 ### Part 2:
 
 ### Step 1
-Move the ultrasonic sensor connections on the RedBoard to pins 7 and 6. Connect the RedBoard, the Motor Driver, and the Motors as shown in Figure ___ .
+Move the ultrasonic sensor connections on the RedBoard to pins 7 and 6. Connect the RedBoard, the Motor Driver, and the Motors as shown in Figure 8.
+
 ![image](https://github.com/user-attachments/assets/138010e0-5664-46e8-8680-f570eebd5641)
 
 
-> Figure __; Two Motor Connection
+> Figure 8; Two Motor Connection
 
 ![image](https://github.com/user-attachments/assets/265c5df7-62cd-4d3e-948f-99ad18fc5121)
 
@@ -91,6 +92,8 @@ Include the code from the distance sensor to make the motors stop when the dista
 
 
 # Results
+
+### Part 1:
 
 ### 1. The results obtained for step 1 of this lab are shown in the table below.
 
@@ -123,6 +126,31 @@ Include the code from the distance sensor to make the motors stop when the dista
 > Figure 14; 
 
 
+### Part 2:
+
+### 1. The results obtained for step 1 of this lab are shown in the table below.
+
+
+> Figure 9; 
+
+### 2. The results obtained for step 2 of this lab are shown in the table below.
+
+
+> Figure 10;
+
+
+### 3. The results obtained for step 3 of this lab are shown in the table below.
+
+
+> Figure 7; 
+
+
+
+
+### 4. The results obtained for step 4 of this lab are shown below.
+
+
+> Figure 14; 
 
 
 # Discussion
