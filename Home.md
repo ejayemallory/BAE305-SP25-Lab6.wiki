@@ -5,7 +5,9 @@
 **Submitted 3/12/2025**
 
 # Introduction/Summary
+In this lab, we will explore how robots sense their surroundings and move with purpose. We will learn how to use an ultrasonic sensor, which helps detect objects and measure distances—similar to how bats and dolphins use sound waves to navigate. We will also control the robot’s wheels using a motor driver, which allows us to change speed and direction.
 
+By the end of this lab, we will write a program that enables the robot to move while avoiding obstacles, just like modern cars with automatic braking systems. This will help us understand how sensors and motors work together to make robots smarter and more efficient.
 
 
 # Materials
