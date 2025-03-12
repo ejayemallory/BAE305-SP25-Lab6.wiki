@@ -31,7 +31,7 @@ By the end of this lab, we will write a program that enables the robot to move w
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
 
 
-### Part 1
+### Part 1:
 
 ### Step 1
 Connect the ultrasonic sensor HC-SR04 as shown in Figure ___.
@@ -57,7 +57,7 @@ Use the ruler provided to test your algorithm.
 
 > Figure 8; Schematic for Step 4
 
-### Part 2
+### Part 2:
 
 ### Step 1
 Move the ultrasonic sensor connections on the RedBoard to pins 7 and 6. Connect the RedBoard, the Motor Driver, and the Motors as shown in Figure ___ .
