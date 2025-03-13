@@ -95,18 +95,45 @@ Include the code from the distance sensor to make the motors stop when the dista
 
 ### Part 1:
 
-### 1. The results obtained for step 1 of this lab are shown in the table below.
+### 1. The results obtained for part 1 of this lab are shown with the code below.
 
 
-> Figure 9; 
+```cpp
+/*
+ * HC-SR04 example sketch
+ *
+ * https://create.arduino.cc/projecthub/Isaac100/getting-started-with-the-hc-sr04-ultrasonic-sensor-036380
+ *
+ * by Isaac100
+ */
 
-### 2. The results obtained for step 2 of this lab are shown in the table below.
+const int trigPin = 11;
+const int echoPin = 12;
 
+float duration, distance;
 
-> Figure 10;
+void setup() {
+  pinMode(trigPin, OUTPUT);
+  pinMode(echoPin, INPUT);
+  Serial.begin(9600);
+}
 
+void loop() {
+  digitalWrite(trigPin, LOW);
+  delayMicroseconds(2);
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(trigPin, LOW);
 
-### 3. The results obtained for step 3 of this lab are shown in the table below.
+  duration = pulseIn(echoPin, HIGH);
+  distance = (duration*.0343)/2;
+  Serial.print("Distance: ");
+  Serial.println(distance);
+  delay(100);
+}
+```
+
+> Code 1; Alogrithm to read the distance between an object and the Ultrasonic Sensor.
 
 
 ![image](https://github.com/user-attachments/assets/50440eb3-75db-4950-8338-915a9093aa02)
