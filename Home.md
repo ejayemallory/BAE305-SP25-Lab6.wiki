@@ -246,8 +246,7 @@ void loop()
 
  
   
-  if (distanceRead > 10)//digitalRead(7) == LOW)
-  {                                                     //if the switch is in the ON position
+                                                       //if the switch is in the ON position
     if (Serial.available() > 0)                         //if the user has sent a command to the RedBoard
     {
       botDirection = Serial.readStringUntil(' ');       //read the characters in the command until you reach the first space
