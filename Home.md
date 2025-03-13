@@ -48,6 +48,8 @@ Connect the ultrasonic sensor HC-SR04 as shown in Figure 3.
 
 > Figure 5; Ultrasonic Sensor Connection
  
+![image](https://github.com/user-attachments/assets/b7bab07f-c6eb-45c3-a5df-b7ba8a816d09)
+
 
 > Figure 6; Schematic for Step 1
 
@@ -77,7 +79,10 @@ Move the ultrasonic sensor connections on the RedBoard to pins 7 and 6. Connect 
 
 > Figure 8; Two Motor Connection
 
-![image](https://github.com/user-attachments/assets/265c5df7-62cd-4d3e-948f-99ad18fc5121)
+![image](https://github.com/user-attachments/assets/3268e175-dbc6-4c68-a570-dd88d1a8cb81)
+
+
+> Figure 9; Schematic for Part 2.
 
 
 ### Step 2
@@ -138,11 +143,11 @@ void loop() {
 
 ![image](https://github.com/user-attachments/assets/50440eb3-75db-4950-8338-915a9093aa02)
 
-> Figure 7; 
+> Figure 10; 
 
 ![image](https://github.com/user-attachments/assets/153b1478-db74-4483-85d0-a36fb98bb190)
 
-> Figure 8; Ruler Test to check accuracy of Ultrasonic Sensor. 
+> Figure 11; Ruler Test to check accuracy of Ultrasonic Sensor. 
 
 The code allows the sensor to measure how far away an object is, and then a ruler was later used to see how accurate the code is and how accurate the sensor is at detecting objects. As shown by the figures above, the measurements of the ultrasonic sensor and ruler measurements are fairly similar. This will be discussed further in the Discussion portion. 
 
