@@ -752,7 +752,7 @@ After moving 1mm the measured distance with the Hypersonic Sensor and the Arduin
 
 **From Part 2 Step 3:** 
 
-1) What is the minimum speed number for the motors to move forward?
+a. What is the minimum speed number for the motors to move forward?
 
 The minimum PWM value required for the motors to start moving for these motors is around 50 (on a scale of 0 to 255). This is why the minimum value used in the code for the motor to move at a slow speed was set at 50 instead of 0, even though the scale for a PWM goes from 0 to 255.
 
