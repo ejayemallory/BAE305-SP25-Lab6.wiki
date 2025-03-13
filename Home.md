@@ -133,24 +133,18 @@ void loop() {
 }
 ```
 
-> Code 1; Alogrithm to read the distance between an object and the Ultrasonic Sensor.
+> Code 1; Algorithm to read the distance between an object and the Ultrasonic Sensor.
 
 
 ![image](https://github.com/user-attachments/assets/50440eb3-75db-4950-8338-915a9093aa02)
 
 > Figure 7; 
 
-
-
-
-### 4. The results obtained for step 4 of this lab are shown below.
-
 ![image](https://github.com/user-attachments/assets/153b1478-db74-4483-85d0-a36fb98bb190)
 
 > Figure 8; Ruler Test to check accuracy of Ultrasonic Sensor. 
 
-
-> Figure 14; 
+The code allows the sensor to measure how far away an object is, and then a ruler was later used to see how accurate the code is and how accurate the sensor is at detecting objects. As shown by the figures above, the measurements of the ultrasonic sensor and ruler measurements are fairly similar. This will be discussed further in the Discussion portion. 
 
 
 ### Part 2:
