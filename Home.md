@@ -42,7 +42,7 @@ This section deals with the method for obtaining your results. Make sure to be c
 ### Part 1:
 
 ### Step 1
-Connect the ultrasonic sensor HC-SR04 as shown in Figure 3.
+Connect the ultrasonic sensor HC-SR04 as shown in Figure 5.
 
 ![image](https://github.com/user-attachments/assets/598023bf-cf16-4a5d-a28c-b76149d73f8e)
 
