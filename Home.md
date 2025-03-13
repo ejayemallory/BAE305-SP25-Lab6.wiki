@@ -5,9 +5,9 @@
 **Submitted 3/12/2025**
 
 # Introduction/Summary
-In this lab, we will explore how robots sense their surroundings and move with purpose. We will learn how to use an ultrasonic sensor, which helps detect objects and measure distances—similar to how bats and dolphins use sound waves to navigate. We will also control the robot’s wheels using a motor driver, which allows us to change speed and direction.
+In this lab, we will explore how robots sense their surroundings and move with purpose. We will learn how to use an ultrasonic sensor, which helps detect objects and measure distances using a code written in Arduino. We will also control the robot’s wheels using a motor driver and Arduino code, which allows us to change speed and direction. At the end, we will combine our knowledge from both the sensor and motors to create a robot that will stop its motors when the sensor detects an obstacle within 10 cm.
 
-By the end of this lab, we will write a program that enables the robot to move while avoiding obstacles, just like modern cars with automatic braking systems. This will help us understand how sensors and motors work together to make robots smarter and more efficient.
+By the end of this lab, we will write a program that enables the robot to move in different speeds and directions, while avoiding obstacles using a sensor, just like modern cars with automatic braking systems. This will help to understand how sensors and motors work together to make robots smarter and more efficient.
 
 
 # Materials
@@ -48,7 +48,7 @@ Connect the ultrasonic sensor HC-SR04 as shown in Figure 3.
 
 > Figure 5; Ultrasonic Sensor Connection
  
-![image](https://github.com/user-attachments/assets/b7bab07f-c6eb-45c3-a5df-b7ba8a816d09)
+![image](https://github.com/user-attachments/assets/29f47421-6d56-4432-86c9-4f3fc67e5248)
 
 
 > Figure 6; Schematic for Step 1
@@ -741,26 +741,26 @@ void leftMotor(int motorSpeed)                        //function for driving the
 
 **From Part 1 Step 4:**
 
-1) What is the resolution of this sensing system?
+a. What is the resolution of this sensing system?
+The HC-SR04 ultrasonic sensor has a resolution of 0.3 cm (3 mm), meaning that it can detect distance changes as small as 3 mm.
 
-2) Try to move your obstacle by a millimeter and determine qualitatively how precise it is.
-
+b. Try to move your obstacle by a millimeter and determine qualitatively how precise it is.
+After moving 1mm the measured distance with the Hypersonic Sensor and the Arduino code was 6.65 mm. After measuring the distance with the ruler, the distance measured was 6.7 mm. This test was then performed again and the measured distance with the code and sensor was 7.22 mm The value found when distance was measured with ruler was 7.3 mm. The precision of the sensor appears to be within ±0.1 mm to 0.2 mm of the ruler measurement. The small variation suggests that the sensor is relatively accurate but may have some minor inconsistencies due to factors such as angles and ultrasonic wave dispersion.
 
 
 **From Part 2 Step 3:** 
 
 1) What is the minimum speed number for the motors to move forward?
+The minimum PWM value required for the motors to start moving for these motors is around 50 (on a scale of 0 to 255). This is why the minimum value used in the code for the motor to move at a slow speed was set at 50 instead of 0, even though the scale for a PWM goes from 0 to 255.
 
-
-
-
-**Further Comments**
 
 
 
 
 # Conclusion
+In this lab, we learned how to use an ultrasonic sensor to measure distances and prevent a robot from colliding with obstacles. The sensor's accuracy was tested and it was found that could detect small changes in distance. I also worked with a motor driver to control two motors, adjusting their speed and direction using an Arduino. By writing a program, we made the motors move forward, turn, and stop based on sensor input. Finally, the Hypersonic sensor and motors were combined so the robot would automatically stop when an object was less than 10 cm away.
 
+This lab helped to understand how sensors and motors work together in robotics. The skills learned will be useful for building more advanced projects in the future.
 
 
 
